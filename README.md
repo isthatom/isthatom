@@ -4,6 +4,12 @@ I study International Information Systems at FAU Erlangen-Nürnberg and am looki
 
 I like working on questions where the way you prepare the data changes the answer. Two examples from my projects are how to compare salaries when many listings omit pay, and how to distinguish a consistent driver from one who had a single exceptional race.
 
+## Featured project · SupplyLens
+
+Explore supplier performance, invoice discrepancies and pricing scenarios across 50,000 synthetic purchase orders.
+
+[Open the live dashboard](https://supplylens-omkar.cottonkazoo128.chatgpt.site) · [Source and case study](supplylens/)
+
 ## Selected work
 
 | Project | What to explore |

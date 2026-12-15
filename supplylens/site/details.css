@@ -1,0 +1,43 @@
+.sl-wrap,.sl-stats,.sl-inputs { display:grid; gap:18px; grid-template-columns:minmax(0,1fr) }
+.sl-stats { grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)) }
+.sl-stats span,.sl-stats small,.sl-help,.sl-pages span { font-size:13px; color:var(--muted); line-height:1.55 }
+.sl-stats strong {display:block; font-size:clamp(19px,2vw,28px); letter-spacing:-.04em; margin:8px 0 4px; font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.sl-wrap .panel { min-width:0 }
+.sl-head,.sl-pages {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sl-head {margin-bottom:18px}
+.sl-head h2 {margin:0 auto 0 0; font-size:18px; letter-spacing:-.025em}
+.sl-head input,.sl-head select,.sl-inputs select {max-width:100%; min-width:0}
+.sl-pages {justify-content:flex-end;margin-top:16px}
+.sl-pages span {margin-right:auto}
+.sl-wrap button:disabled {opacity:.5; cursor:default}
+.sl-scroll {overflow:auto;max-width:100%;scrollbar-width:thin}
+.sl-scroll table {width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse; font-size:13px;white-space:nowrap}
+.sl-scroll :is(td,th) {text-align:right;border-bottom:1px solid var(--line); padding:14px 12px}
+.sl-scroll :is(td,th):first-child {text-align:left}
+.sl-scroll th {font-size:12px;background:var(--bg);color:var(--muted);font-weight:600}
+.sl-scroll tbody tr:hover {background:var(--bg)}
+.sl-open {border:0!important; background:none!important; box-shadow:none!important; padding:0!important; height:auto!important;color:var(--ink);font-size:inherit; font-weight:600}
+.sl-open span {color:var(--accent);margin-left:3px}
+.sl-open:hover {text-decoration:underline}
+.sl-tag {display:inline-block; padding:4px 9px; border-radius:20px; font-size:12px; font-weight:600; background:var(--soft);color:var(--accent)}
+.sl-warn {background:#fff1d5;color:#834309}
+.sl-over,.sl-danger {color:var(--red)}
+.sl-danger {background:color-mix(in srgb,var(--red) 10%,var(--card))}
+.sl-help {margin:16px 0 0}
+.sl-dialog {width:min(650px,94vw);max-width:94vw;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:auto}
+.sl-dialog::backdrop {background:rgba(5,22,36,.47);backdrop-filter:blur(3px)}
+.sl-dialog .sl-help {margin-bottom:16px}
+.sl-inputs {grid-template-columns:1fr 1.25fr auto;align-items:end;gap:24px}
+.sl-inputs label {min-width:0;font-size:14px;font-weight:600}
+.sl-inputs select,.sl-inputs input {display:block; width:100%; margin:8px 0 0}
+.sl-inputs output {float:right;color:var(--accent)}
+.sl-inputs input[type=range] {height:38px;padding:0;accent-color:var(--accent);cursor:pointer}
+.sl-meter {display:inline-block;width:80px;height:7px;border-radius:10px;background:var(--line);overflow:hidden;margin-right:8px;text-align:left}
+.sl-meter i {display:block;height:100%;background:var(--accent);border-radius:inherit}
+@media(max-width:800px) {
+  .sl-inputs {grid-template-columns:1fr;gap:14px}
+  .sl-head h2 {flex-basis:100%}
+  .sl-dialog .sl-head h2 {flex:1}
+  .sl-head input {width:100%}
+  .sl-wrap,.sl-stats {gap:12px}
+}
